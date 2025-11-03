@@ -1,0 +1,97 @@
+[
+    {
+        "id": 1,
+        "title": "Personal Portfolio Website",
+        "description": "Modern, fully responsive portfolio website showcasing both web development and data analytics expertise. Features advanced animations, dark/light theme toggle, loading screens, and professional design elements. Built with clean HTML5, CSS3, and JavaScript for optimal performance and user experience.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Dark Mode", "Animations", "Web Performance"],
+        "image": "assets/images/portfolio-website.jpg",
+        "liveLink": "index.html",
+        "githubLink": "https://github.com/Lakshmiprasanthg/portfolio",
+        "features": [
+            "Responsive design for all devices",
+            "Dark/Light theme toggle",
+            "Smooth scrolling animations",
+            "Interactive terminal loading screen",
+            "Professional project showcase",
+            "Contact form integration",
+            "Optimized performance"
+        ],
+        "challenges": [
+            "Creating smooth animations",
+            "Cross-browser compatibility",
+            "Performance optimization",
+            "Responsive design implementation"
+        ],
+        "outcome": "Successfully created a professional portfolio website that effectively showcases both web development and data analytics skills, serving as a comprehensive digital presence for career opportunities."
+    },
+    {
+        "id": 2,
+        "title": "Amazon Prime Content Analytics Dashboard",
+        "description": "Comprehensive Power BI dashboard analyzing Amazon Prime video content trends, viewer demographics, and content performance metrics. Features interactive visualizations, filters for content type and release year, and key performance indicators including viewer engagement, content distribution, and regional preferences.",
+        "technologies": ["Power BI", "Data Analysis", "Dashboard Design", "Data Visualization", "Excel", "SQL"],
+        "image": "assets/images/amazon-prime-dashboard.jpg",
+        "liveLink": "#",
+        "githubLink": "#",
+        "features": [
+            "Interactive data visualizations",
+            "Content performance metrics",
+            "Viewer demographic analysis",
+            "Geographic content distribution",
+            "Time-series trend analysis",
+            "Custom filters and slicers"
+        ],
+        "challenges": [
+            "Data cleaning and preprocessing",
+            "Complex relationship modeling",
+            "Performance optimization for large datasets",
+            "Creating intuitive user interface"
+        ],
+        "outcome": "Successfully created a comprehensive analytics solution that provides actionable insights into content performance and viewer preferences, enabling data-driven decision making for content strategy."
+    },
+    {
+        "id": 3,
+        "title": "Sales Performance Analytics",
+        "description": "Advanced Excel-based sales analytics system with automated reporting features, trend analysis, and performance tracking across multiple regions and product categories.",
+        "technologies": ["Excel", "VBA", "Pivot Tables", "Data Analysis", "Charts & Graphs"],
+        "image": "assets/images/sales-analytics.jpg",
+        "liveLink": "#",
+        "githubLink": "#",
+        "features": [
+            "Automated report generation",
+            "Regional performance comparison",
+            "Product category analysis",
+            "Sales forecasting models",
+            "Interactive dashboards"
+        ],
+        "challenges": [
+            "Large dataset handling in Excel",
+            "Complex formula optimization",
+            "User-friendly interface design",
+            "Automated data refresh"
+        ],
+        "outcome": "Delivered a robust analytics solution that reduced reporting time by 70% and improved decision-making accuracy through clear data visualization."
+    },
+    {
+        "id": 4,
+        "title": "Customer Segmentation Analysis",
+        "description": "Python-based customer segmentation project using machine learning algorithms to identify distinct customer groups and behavior patterns for targeted marketing strategies.",
+        "technologies": ["Python", "Pandas", "Scikit-learn", "Matplotlib", "Seaborn", "Jupyter Notebook"],
+        "image": "assets/images/customer-segmentation.jpg",
+        "liveLink": "#",
+        "githubLink": "#",
+        "features": [
+            "K-means clustering algorithm",
+            "Customer behavior analysis",
+            "Data preprocessing pipeline",
+            "Statistical analysis",
+            "Visualization of segments"
+        ],
+        "challenges": [
+            "Data quality issues",
+            "Feature selection and engineering",
+            "Optimal cluster determination",
+            "Interpreting business insights"
+        ],
+        "outcome": "Identified 5 distinct customer segments with 85% accuracy, enabling targeted marketing campaigns that increased customer engagement by 40%."
+    }
+]

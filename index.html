@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAKSHMIPRASANTH G - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css?v=5.0">
+    <link rel="stylesheet" href="css/dark-mode.css?v=5.0">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body class="dark-mode">
+
+    <!-- Initial Loading Animation -->
+    <div id="initial-loader" class="initial-loader" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; z-index: 9999; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); display: flex; align-items: center; justify-content: center;">
+        <!-- Code Compilation Effect -->
+        <div id="terminal-screen" class="terminal-screen" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; z-index: 10;">
+            <div class="code-compiler">
+                <div class="compiler-header">
+                    <div class="window-controls">
+                        <span class="control red"></span>
+                        <span class="control yellow"></span>
+                        <span class="control green"></span>
+                    </div>
+                    <span class="file-name">portfolio.js</span>
+                    <div class="compiler-actions">
+                        <span class="action-btn">⚡ Compile</span>
+                    </div>
+                </div>
+                <div class="compiler-body">
+                    <div class="line-numbers">
+                        <span class="line-num">1</span>
+                        <span class="line-num">2</span>
+                        <span class="line-num">3</span>
+                        <span class="line-num">4</span>
+                        <span class="line-num">5</span>
+                        <span class="line-num">6</span>
+                        <span class="line-num">7</span>
+                        <span class="line-num">8</span>
+                        <span class="line-num">9</span>
+                    </div>
+                    <div class="code-content">
+                        <div class="code-lines">
+                            <div class="code-line" data-delay="0">
+                                <span class="keyword">const</span> <span class="variable">developer</span> <span class="operator">=</span> <span class="bracket">{</span>
+                            </div>
+                            <div class="code-line" data-delay="400">
+                                &nbsp;&nbsp;<span class="property">name</span><span class="operator">:</span> <span class="string">'Lakshmiprasanth G'</span><span class="operator">,</span>
+                            </div>
+                            <div class="code-line" data-delay="800">
+                                &nbsp;&nbsp;<span class="property">role</span><span class="operator">:</span> <span class="string">'Full Stack Developer'</span><span class="operator">,</span>
+                            </div>
+                            <div class="code-line" data-delay="1200">
+                                &nbsp;&nbsp;<span class="property">skills</span><span class="operator">:</span> <span class="bracket">[</span><span class="string">'React'</span><span class="operator">,</span> <span class="string">'Python'</span><span class="operator">,</span> <span class="string">'SQL'</span><span class="bracket">]</span><span class="operator">,</span>
+                            </div>
+                            <div class="code-line" data-delay="1600">
+                                &nbsp;&nbsp;<span class="property">passion</span><span class="operator">:</span> <span class="string">'Building Amazing Solutions'</span>
+                            </div>
+                            <div class="code-line" data-delay="2000">
+                                <span class="bracket">}</span><span class="operator">;</span>
+                            </div>
+                            <div class="code-line" data-delay="2400">
+                                <span class="comment">// Initializing portfolio experience...</span>
+                            </div>
+                            <div class="code-line" data-delay="2800">
+                                <span class="variable">developer</span><span class="operator">.</span><span class="method">createPortfolio</span><span class="bracket">()</span><span class="operator">;</span>
+                            </div>
+                            <div class="code-line" data-delay="3200">
+                                <span class="keyword">console</span><span class="operator">.</span><span class="method">log</span><span class="bracket">(</span><span class="string">'Welcome to my portfolio!'</span><span class="bracket">)</span><span class="operator">;</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="compilation-footer">
+                    <div class="compilation-status">
+                        <div class="status-line">
+                            <span class="status-icon">⚡</span>
+                            <span class="status-text" id="compile-status">Starting compilation...</span>
+                            <span class="percentage" id="compile-percentage">0%</span>
+                        </div>
+                        <div class="progress-bar-compiler">
+                            <div class="progress-fill-compiler" id="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading screen -->
+        <div id="loading-screen" class="loading-screen">
+            <div class="loading-content">
+                <h2 class="loading-title">LACHU'S PORTFOLIO</h2>
+                <div class="loading-spinner">
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                </div>
+                <p class="loading-text">Loading...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress">
+        <div class="progress-bar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo" aria-label="Logo: Lachu">
+                <h3 class="logo-text"><span class="logo-first">LACHU</span></h3>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#certifications" class="nav-link">Certifications</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <!-- Animated Background -->
+        <div class="hero-background">
+            <div class="animated-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+
+        </div>
+        
+        <div class="home-content">
+            <div class="text-content fade-in-up">
+                <h1>Hi, I'm <span class="highlight">LAKSHMIPRASANTH G</span></h1>
+                <div class="typing-container">
+                    <span class="typing-text">I'm a </span>
+                    <span id="typing-animation" class="typing-animation"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="description">
+                    Versatile Software Engineering student with expertise in both Web Development and Data Analytics. 
+                    Proficient in Python, SQL, Power BI, HTML, CSS, JavaScript, and React. 
+                    Passionate about creating interactive web applications and transforming data into actionable insights.
+                </p>
+                <div class="home-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-handshake"></i> Hire Me
+                    </a>
+                    <a href="Lakshmiprasanth G - Resume.pdf" download class="btn btn-secondary">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://mail.google.com/mail/?view=cm&to=lp589304@gmail.com&su=Portfolio%20Inquiry" class="social-link" title="Compose Email in Gmail" target="_blank" rel="noopener" aria-label="Open Gmail compose to email lp589304@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+916383118447" class="social-link">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/lakshmiprasanth-g-62708026a/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/Lakshmiprasanthg" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-pic">
+                    <img src="profile.jpg" alt="LAKSHMIPRASANTH G" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            
+            <!-- Introduction Card -->
+            <div class="about-intro-card">
+                <div class="intro-content">
+                    <div class="intro-text">
+                        <h3>Professional Summary</h3>
+                        <p>
+                            A dedicated Software Engineering student with dual expertise in Web Development and Data Analytics. 
+                            Currently pursuing B.E. in Computer Science Engineering with a strong academic record (CGPA: 8.1). 
+                            Proficient in modern web technologies (HTML, CSS, JavaScript, React) and data analysis tools 
+                            (Python, SQL, Power BI). Experienced in creating responsive web applications and transforming 
+                            data into interactive dashboards. Seeking opportunities to leverage full-stack development 
+                            and analytical skills in dynamic tech environments.
+                        </p>
+                    </div>
+                    <div class="intro-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">8.1</div>
+                            <div class="stat-label">CGPA</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">2+</div>
+                            <div class="stat-label">Internships</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">8+</div>
+                            <div class="stat-label">Tech Skills</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">What I Do</h2>
+            <div class="services-intro">
+                <p>Combining technical expertise with creative problem-solving to deliver comprehensive solutions</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Web Development</h3>
+                        <p>Creating responsive, modern web applications using React, JavaScript, HTML5, and CSS3. Focus on user experience and performance optimization.</p>
+                        <ul class="service-features">
+                            <li>Responsive Design</li>
+                            <li>React Applications</li>
+                            <li>Modern JavaScript</li>
+                            <li>Performance Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Data Analytics</h3>
+                        <p>Transforming raw data into actionable insights using Python, SQL, and advanced statistical methods. Expertise in machine learning and predictive modeling.</p>
+                        <ul class="service-features">
+                            <li>Statistical Analysis</li>
+                            <li>Machine Learning</li>
+                            <li>Python & SQL</li>
+                            <li>Predictive Modeling</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Data Visualization</h3>
+                        <p>Creating interactive dashboards and compelling visual stories using Power BI, Matplotlib, and modern charting libraries.</p>
+                        <ul class="service-features">
+                            <li>Interactive Dashboards</li>
+                            <li>Power BI Expertise</li>
+                            <li>Chart.js & D3.js</li>
+                            <li>Business Intelligence</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Expertise</h2>
+            <div class="skills-intro">
+                <p>Mastering cutting-edge technologies to deliver exceptional digital solutions</p>
+            </div>
+            
+            <!-- Expertise Showcase -->
+            <div class="expertise-showcase">
+                <!-- Frontend Development Expertise -->
+                <div class="expertise-domain" data-aos="fade-up" data-aos-delay="100">
+                    <div class="domain-header">
+                        <div class="domain-icon-wrapper">
+                            <div class="domain-icon frontend">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="domain-pulse"></div>
+                        </div>
+                        <div class="domain-info">
+                            <h3>Frontend Development</h3>
+                            <p>Crafting beautiful, responsive user interfaces</p>
+                            <div class="domain-stats">
+                                <span class="stat-badge">4+ Technologies</span>
+                                <span class="stat-badge">Advanced Level</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="technologies-grid">
+                        <div class="tech-card html">
+                            <div class="tech-card-inner">
+                                <div class="tech-front" data-level="Expert">
+                                    <div class="tech-logo">
+                                        <i class="fab fa-html5"></i>
+                                    </div>
+                                    <h4>HTML5</h4>
+                                    <div class="proficiency-ring">
+                                        <div class="ring-progress" data-progress="90">
+                                            <span class="percentage">90%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-back">
+                                    <h4>HTML5</h4>
+                                    <ul class="tech-features">
+                                        <li>Semantic Markup</li>
+                                        <li>Accessibility Standards</li>
+                                        <li>Modern HTML APIs</li>
+                                        <li>SEO Optimization</li>
+                                    </ul>
+                                    <div class="experience-level">Expert</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tech-card css">
+                            <div class="tech-card-inner">
+                                <div class="tech-front" data-level="Advanced">
+                                    <div class="tech-logo">
+                                        <i class="fab fa-css3-alt"></i>
+                                    </div>
+                                    <h4>CSS3</h4>
+                                    <div class="proficiency-ring">
+                                        <div class="ring-progress" data-progress="85">
+                                            <span class="percentage">85%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-back">
+                                    <h4>CSS3</h4>
+                                    <ul class="tech-features">
+                                        <li>Advanced Animations</li>
+                                        <li>Grid & Flexbox</li>
+                                        <li>SCSS/SASS</li>
+                                        <li>Responsive Design</li>
+                                    </ul>
+                                    <div class="experience-level">Advanced</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tech-card js">
+                            <div class="tech-card-inner">
+                                <div class="tech-front" data-level="Advanced">
+                                    <div class="tech-logo">
+                                        <i class="fab fa-js-square"></i>
+                                    </div>
+                                    <h4>JavaScript</h4>
+                                    <div class="proficiency-ring">
+                                        <div class="ring-progress" data-progress="80">
+                                            <span class="percentage">80%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-back">
+                                    <h4>JavaScript</h4>
+                                    <ul class="tech-features">
+                                        <li>ES6+ Features</li>
+                                        <li>DOM Manipulation</li>
+                                        <li>API Integration</li>
+                                        <li>Async Programming</li>
+                                    </ul>
+                                    <div class="experience-level">Advanced</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tech-card react">
+                            <div class="tech-card-inner">
+                                <div class="tech-front" data-level="Intermediate">
+                                    <div class="tech-logo">
+                                        <i class="fab fa-react"></i>
+                                    </div>
+                                    <h4>React</h4>
+                                    <div class="proficiency-ring">
+                                        <div class="ring-progress" data-progress="75">
+                                            <span class="percentage">75%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-back">
+                                    <h4>React</h4>
+                                    <ul class="tech-features">
+                                        <li>Component Architecture</li>
+                                        <li>Hooks & Context</li>
+                                        <li>State Management</li>
+                                        <li>Performance Optimization</li>
+                                    </ul>
+                                    <div class="experience-level">Intermediate</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Analytics Expertise -->
+                <div class="expertise-domain" data-aos="fade-up" data-aos-delay="200">
+                    <div class="domain-header">
+                        <div class="domain-icon-wrapper">
+                            <div class="domain-icon analytics">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="domain-pulse"></div>
+                        </div>
+                        <div class="domain-info">
+                            <h3>Data Analytics</h3>
+                            <p>Transforming data into actionable insights</p>
+                            <div class="domain-stats">
+                                <span class="stat-badge">4+ Tools</span>
+                                <span class="stat-badge">Professional Level</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="technologies-grid">
+                        <div class="tech-card python">
+                            <div class="tech-card-inner">
+                                <div class="tech-front" data-level="Advanced">
+                                    <div class="tech-logo">
+                                        <i class="fab fa-python"></i>
+                                    </div>
+                                    <h4>Python</h4>
+                                    <div class="proficiency-ring">
+                                        <div class="ring-progress" data-progress="85">
+                                            <span class="percentage">85%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-back">
+                                    <h4>Python</h4>
+                                    <ul class="tech-features">
+                                        <li>Pandas & NumPy</li>
+                                        <li>Scikit-learn</li>
+                                        <li>Data Visualization</li>
+                                        <li>Statistical Analysis</li>
+                                    </ul>
+                                    <div class="experience-level">Advanced</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tech-card sql">
+                            <div class="tech-card-inner">
+                                <div class="tech-front" data-level="Expert">
+                                    <div class="tech-logo">
+                                        <i class="fas fa-database"></i>
+                                    </div>
+                                    <h4>SQL</h4>
+                                    <div class="proficiency-ring">
+                                        <div class="ring-progress" data-progress="90">
+                                            <span class="percentage">90%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-back">
+                                    <h4>SQL</h4>
+                                    <ul class="tech-features">
+                                        <li>Complex Queries</li>
+                                        <li>Data Modeling</li>
+                                        <li>Performance Optimization</li>
+                                        <li>Database Management</li>
+                                    </ul>
+                                    <div class="experience-level">Expert</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tech-card powerbi">
+                            <div class="tech-card-inner">
+                                <div class="tech-front" data-level="Advanced">
+                                    <div class="tech-logo">
+                                        <i class="fas fa-chart-bar"></i>
+                                    </div>
+                                    <h4>Power BI</h4>
+                                    <div class="proficiency-ring">
+                                        <div class="ring-progress" data-progress="88">
+                                            <span class="percentage">88%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-back">
+                                    <h4>Power BI</h4>
+                                    <ul class="tech-features">
+                                        <li>Interactive Dashboards</li>
+                                        <li>DAX Functions</li>
+                                        <li>Data Modeling</li>
+                                        <li>Business Intelligence</li>
+                                    </ul>
+                                    <div class="experience-level">Advanced</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tech-card excel">
+                            <div class="tech-card-inner">
+                                <div class="tech-front" data-level="Advanced">
+                                    <div class="tech-logo">
+                                        <i class="fas fa-file-excel"></i>
+                                    </div>
+                                    <h4>Excel</h4>
+                                    <div class="proficiency-ring">
+                                        <div class="ring-progress" data-progress="85">
+                                            <span class="percentage">85%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tech-back">
+                                    <h4>Excel</h4>
+                                    <ul class="tech-features">
+                                        <li>Advanced Formulas</li>
+                                        <li>Pivot Tables</li>
+                                        <li>VBA Macros</li>
+                                        <li>Data Analysis</li>
+                                    </ul>
+                                    <div class="experience-level">Advanced</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professional Skills Showcase -->
+                <div class="professional-skills-showcase" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skills-header">
+                        <div class="skills-icon-wrapper">
+                            <div class="skills-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                        </div>
+                        <div class="skills-info">
+                            <h3>Core Competencies</h3>
+                            <p>Essential skills that drive success in every project</p>
+                        </div>
+                    </div>
+
+                    <div class="competencies-grid">
+                        <div class="competency-card">
+                            <div class="competency-icon adaptability">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h4>Adaptability</h4>
+                            <p>Quickly mastering new technologies and adapting to evolving requirements</p>
+                        </div>
+
+                        <div class="competency-card">
+                            <div class="competency-icon attention">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h4>Attention to Detail</h4>
+                            <p>Ensuring precision and accuracy in every line of code and data point</p>
+                        </div>
+
+                        <div class="competency-card">
+                            <div class="competency-icon time-management">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h4>Time Management</h4>
+                            <p>Efficiently prioritizing tasks and consistently meeting project deadlines</p>
+                        </div>
+
+                        <div class="competency-card">
+                            <div class="competency-icon communication">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h4>Communication</h4>
+                            <p>Clearly articulating technical concepts to diverse stakeholder groups</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-intro">
+                <p>Academic journey focused on computer science and software engineering excellence</p>
+            </div>
+            <div class="education-grid">
+                <!-- Bachelor's Degree Card -->
+                <div class="education-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="education-image">
+                        <div class="education-placeholder">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="education-overlay">
+                            <div class="education-info">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Currently Pursuing</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="education-content">
+                        <h3>Bachelor of Engineering</h3>
+                        <h4>Computer Science Engineering</h4>
+                        <p>
+                            Currently pursuing Computer Science Engineering with a focus on software development, 
+                            data structures, algorithms, and modern web technologies. Maintaining strong academic 
+                            performance with extensive practical project experience.
+                        </p>
+                        <div class="education-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Duration:</span>
+                                <span class="detail-value">2022 - 2026 (Expected)</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">CGPA:</span>
+                                <span class="detail-value">8.1/10</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Semester:</span>
+                                <span class="detail-value">6th (Current)</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Specialization:</span>
+                                <span class="detail-value">Software Engineering & Data Analytics</span>
+                            </div>
+                        </div>
+                        <div class="education-highlights">
+                            <span class="highlight-tag">15+ Projects</span>
+                            <span class="highlight-tag">Coding Competitions</span>
+                            <span class="highlight-tag">Academic Excellence</span>
+                            <span class="highlight-tag">Industry Internships</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Higher Secondary Education Card -->
+                <div class="education-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="education-image">
+                        <div class="education-placeholder">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="education-overlay">
+                            <div class="education-info">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="education-content">
+                        <h3>Higher Secondary Education</h3>
+                        <h4>Mathematics & Computer Science</h4>
+                        <p>
+                            Completed Higher Secondary Education with Mathematics and Computer Science as major subjects. 
+                            Built strong foundation in analytical thinking, programming fundamentals, and mathematical 
+                            problem-solving that laid the groundwork for engineering studies.
+                        </p>
+                        <div class="education-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Duration:</span>
+                                <span class="detail-value">2020 - 2022</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Score:</span>
+                                <span class="detail-value">75.6%</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Grade:</span>
+                                <span class="detail-value">First Class</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Focus:</span>
+                                <span class="detail-value">Math & Computer Science</span>
+                            </div>
+                        </div>
+                        <div class="education-highlights">
+                            <span class="highlight-tag">Mathematics</span>
+                            <span class="highlight-tag">Computer Science</span>
+                            <span class="highlight-tag">Physics</span>
+                            <span class="highlight-tag">First Class</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="experience-intro">
+                <p>Hands-on experience in web development and data analytics through industry internships</p>
+            </div>
+            <div class="experience-grid">
+                <!-- Web Development Internship Card -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="experience-image">
+                        <div class="experience-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="experience-overlay">
+                            <div class="experience-info">
+                                <i class="fas fa-star"></i>
+                                <span>Recent Experience</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-content">
+                        <h3>Web Development Intern</h3>
+                        <h4>Flutions</h4>
+                        <p>
+                            Developed responsive web applications using modern frontend technologies. Collaborated with 
+                            a team to deliver 5+ client projects, gaining hands-on experience in React, JavaScript, 
+                            and contemporary web development practices.
+                        </p>
+                        <div class="experience-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Duration:</span>
+                                <span class="detail-value">August 2025 (1 Month)</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Projects:</span>
+                                <span class="detail-value">5+ Delivered</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Team Size:</span>
+                                <span class="detail-value">3 Members</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Success Rate:</span>
+                                <span class="detail-value">100%</span>
+                            </div>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Git</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Science Internship - Prodigy -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="experience-image">
+                        <div class="experience-placeholder">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="experience-overlay">
+                            <div class="experience-info">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-content">
+                        <h3>Data Science Intern</h3>
+                        <h4>Prodigy Infotech</h4>
+                        <p>
+                            Analyzed 10+ datasets and built 5 machine learning models with 95% accuracy. Developed 
+                            statistical analysis skills using Python, Pandas, and Scikit-learn while generating 
+                            3 comprehensive business reports.
+                        </p>
+                        <div class="experience-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Duration:</span>
+                                <span class="detail-value">May 2024 (1 Month)</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Datasets:</span>
+                                <span class="detail-value">10+ Analyzed</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">ML Models:</span>
+                                <span class="detail-value">5 Built</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Accuracy:</span>
+                                <span class="detail-value">95%</span>
+                            </div>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Matplotlib</span>
+                            <span class="tech-tag">Statistical Analysis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Science Internship - YBI -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="experience-image">
+                        <div class="experience-placeholder">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="experience-overlay">
+                            <div class="experience-info">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-content">
+                        <h3>Data Science Intern</h3>
+                        <h4>YBI Foundation</h4>
+                        <p>
+                            Created 8+ interactive dashboards and delivered 15+ business insights through data 
+                            visualization. Mastered Power BI, Excel Analytics, and Tableau while improving 
+                            reporting efficiency by 40%.
+                        </p>
+                        <div class="experience-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Duration:</span>
+                                <span class="detail-value">April 2024 (1 Month)</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Dashboards:</span>
+                                <span class="detail-value">8+ Interactive</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Insights:</span>
+                                <span class="detail-value">15+ Business</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Efficiency:</span>
+                                <span class="detail-value">40% Improvement</span>
+                            </div>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Power BI</span>
+                            <span class="tech-tag">Excel Analytics</span>
+                            <span class="tech-tag">Tableau</span>
+                            <span class="tech-tag">Data Visualization</span>
+                            <span class="tech-tag">Business Intelligence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Portfolio Website Project -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="index.html" target="_blank" class="project-link" title="View Live">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Lakshmiprasanthg/Lachu-portfolio" target="_blank" class="project-link" title="GitHub Repository">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            Modern, fully responsive portfolio website showcasing both web development and data analytics expertise. 
+                            Features advanced animations, dark/light theme toggle, loading screens, and professional design elements. 
+                            Built with clean HTML5, CSS3, and JavaScript.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive Design</span>
+                            <span class="tech-tag">Dark Mode</span>
+                            <span class="tech-tag">Animations</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Amazon Prime Analytics Dashboard -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="amazon prime dashboard.pbix" download class="project-link" title="Download Dashboard">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                                <a href="#" class="project-link" title="View Details" onclick="showDashboardModal()">
+                                    <i class="fas fa-info-circle"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Amazon Prime Content Analytics Dashboard</h3>
+                        <p>
+                            Comprehensive Power BI dashboard analyzing Amazon Prime video streaming data with interactive visualizations. 
+                            Features content performance metrics, viewer demographics analysis, trending patterns, and key insights 
+                            for data-driven decision making in the entertainment industry.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Power BI</span>
+                            <span class="tech-tag">Data Analytics</span>
+                            <span class="tech-tag">Data Visualization</span>
+                            <span class="tech-tag">Business Intelligence</span>
+                            <span class="tech-tag">Dashboard Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Professional Certifications</h2>
+            <div class="certifications-content" data-aos="fade-up" data-aos-delay="100">
+                <div class="certifications-intro">
+                    <p>Verified certifications demonstrating expertise in web development, data analytics, and professional skills</p>
+                </div>
+                
+                <div class="certificates-grid">
+                    <!-- DevTown Certificate -->
+                    <div class="certificate-card" data-aos="fade-up" data-aos-delay="100" onclick="openCertificateModal('Certificates/DEVTOWN.jpg', 'DevTown Web Development Certification')">
+                        <div class="certificate-image">
+                            <img src="Certificates/DEVTOWN.jpg" alt="DevTown Certification" loading="lazy">
+                            <div class="certificate-overlay">
+                                <div class="certificate-info">
+                                    <i class="fas fa-search-plus"></i>
+                                    <span>View Certificate</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-details">
+                            <h4>DevTown</h4>
+                            <p>Web Development</p>
+                        </div>
+                    </div>
+
+                    <!-- Flutions Certificate -->
+                    <div class="certificate-card" data-aos="fade-up" data-aos-delay="200" onclick="openCertificateModal('Certificates/FLUTIONS.jpg', 'Flutions Internship Completion Certificate')">
+                        <div class="certificate-image">
+                            <img src="Certificates/FLUTIONS.jpg" alt="Flutions Certification" loading="lazy">
+                            <div class="certificate-overlay">
+                                <div class="certificate-info">
+                                    <i class="fas fa-search-plus"></i>
+                                    <span>View Certificate</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-details">
+                            <h4>Flutions</h4>
+                            <p>Internship Completion</p>
+                        </div>
+                    </div>
+
+                    <!-- Prodigy Certificate -->
+                    <div class="certificate-card" data-aos="fade-up" data-aos-delay="300" onclick="openCertificateModal('Certificates/PRODIGY.jpg', 'Prodigy InfoTech Certification')">
+                        <div class="certificate-image">
+                            <img src="Certificates/PRODIGY.jpg" alt="Prodigy Certification" loading="lazy">
+                            <div class="certificate-overlay">
+                                <div class="certificate-info">
+                                    <i class="fas fa-search-plus"></i>
+                                    <span>View Certificate</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-details">
+                            <h4>Prodigy InfoTech</h4>
+                            <p>Technology Training</p>
+                        </div>
+                    </div>
+
+                    <!-- SkillUp Certificate -->
+                    <div class="certificate-card" data-aos="fade-up" data-aos-delay="400" onclick="openCertificateModal('Certificates/SKILLUP.jpg', 'SkillUp Professional Development Certificate')">
+                        <div class="certificate-image">
+                            <img src="Certificates/SKILLUP.jpg" alt="SkillUp Certification" loading="lazy">
+                            <div class="certificate-overlay">
+                                <div class="certificate-info">
+                                    <i class="fas fa-search-plus"></i>
+                                    <span>View Certificate</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-details">
+                            <h4>SkillUp</h4>
+                            <p>Professional Development</p>
+                        </div>
+                    </div>
+
+                    <!-- YBI Certificate -->
+                    <div class="certificate-card" data-aos="fade-up" data-aos-delay="500" onclick="openCertificateModal('Certificates/YBI.jpg', 'YBI Foundation Data Analytics Certificate')">
+                        <div class="certificate-image">
+                            <img src="Certificates/YBI.jpg" alt="YBI Certification" loading="lazy">
+                            <div class="certificate-overlay">
+                                <div class="certificate-info">
+                                    <i class="fas fa-search-plus"></i>
+                                    <span>View Certificate</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-details">
+                            <h4>YBI Foundation</h4>
+                            <p>Data Analytics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Modal -->
+    <div id="certificateModal" class="certificate-modal">
+        <div class="modal-overlay" onclick="closeCertificateModal()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="certificateTitle">Certificate</h3>
+                <button class="modal-close" onclick="closeCertificateModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="certificate-display">
+                    <img id="certificateImage" src="" alt="Certificate" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Dashboard Modal -->
+    <div id="dashboardModal" class="dashboard-modal">
+        <div class="modal-overlay" onclick="closeDashboardModal()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Amazon Prime Analytics Dashboard</h3>
+                <button class="modal-close" onclick="closeDashboardModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="dashboard-info">
+                    <div class="dashboard-overview">
+                        <h4>Project Overview</h4>
+                        <p>This comprehensive Power BI dashboard provides deep insights into Amazon Prime video streaming data, helping stakeholders make data-driven decisions about content strategy and user engagement.</p>
+                    </div>
+                    
+                    <div class="dashboard-features">
+                        <h4>Key Features</h4>
+                        <ul>
+                            <li><i class="fas fa-chart-bar"></i> Interactive content performance metrics</li>
+                            <li><i class="fas fa-users"></i> Demographic analysis and user segmentation</li>
+                            <li><i class="fas fa-trending-up"></i> Trending content identification</li>
+                            <li><i class="fas fa-globe"></i> Geographic viewing patterns</li>
+                            <li><i class="fas fa-clock"></i> Time-based consumption analytics</li>
+                            <li><i class="fas fa-star"></i> Rating and engagement correlations</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dashboard-tech">
+                        <h4>Technologies & Techniques</h4>
+                        <div class="tech-grid">
+                            <div class="tech-item">
+                                <i class="fas fa-chart-pie"></i>
+                                <span>Power BI Desktop</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-database"></i>
+                                <span>Data Modeling</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-filter"></i>
+                                <span>DAX Calculations</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-palette"></i>
+                                <span>Custom Visualizations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-actions">
+                    <a href="amazon prime dashboard.pbix" download class="btn btn-primary">
+                        <i class="fas fa-download"></i>
+                        Download Dashboard (.pbix)
+                    </a>
+                    <button class="btn btn-secondary" onclick="closeDashboardModal()">
+                        <i class="fas fa-times"></i>
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>
+                        I'm always interested in new opportunities and collaborations in both web development and data analytics. 
+                        Whether you have a web application project, need data visualization solutions, or just want to discuss 
+                        technology trends, feel free to reach out!
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>lp589304@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 6383118447</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Pernambut, Vellore, Tamil Nadu</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Send via Gmail
+                            </button>
+                            <a href="https://mail.google.com/mail/?view=cm&to=lp589304@gmail.com&su=Portfolio%20Inquiry" 
+                               target="_blank" 
+                               class="btn btn-secondary" 
+                               style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+                                <i class="fab fa-google"></i> Direct Gmail
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 LAKSHMIPRASANTH G. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://mail.google.com/mail/?view=cm&to=lp589304@gmail.com&su=Portfolio%20Inquiry" class="social-link" title="Compose Email in Gmail" target="_blank" rel="noopener" aria-label="Open Gmail compose to email lp589304@gmail.com">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </a>
+                    <a href="tel:+916383118447" class="social-link" title="Call">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/lakshmiprasanth-g-62708026a/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/Lakshmiprasanthg" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/initial-animation.js?v=2.1"></script>
+    <script src="js/main.js?v=2.0"></script>
+    <script src="js/typing-animation.js?v=2.0"></script>
+    <script src="js/animations.js?v=2.0"></script>
+</body>
+</html>

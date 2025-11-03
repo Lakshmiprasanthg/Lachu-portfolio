@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Downloads/Lachu portfolio/initialanimation"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Lachu portfolio"
+	}
+}

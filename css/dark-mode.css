@@ -1,0 +1,1088 @@
+/* Dark Mode Styles */
+body.dark-mode {
+    --primary-color: #3498db;
+    --secondary-color: #ecf0f1;
+    --accent-color: #e74c3c;
+    --bg-color: #1a1a1a;
+    --section-bg: #2c2c2c;
+    --card-bg: #2a2a2a;
+    --text-color: #ecf0f1;
+    --text-light: #bdc3c7;
+    --text-muted: #8b949e;
+    --border-color: #404040;
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 10px 30px rgba(0, 0, 0, 0.4);
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Dark mode navbar - matching hero background for seamless look */
+body.dark-mode .navbar,
+body.dark-mode nav.navbar,
+html body.dark-mode .navbar {
+    background: linear-gradient(135deg, var(--bg-color) 0%, var(--section-bg) 100%) !important;
+    border: none !important;
+    border-bottom: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+}
+
+body.dark-mode .nav-container {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+body.dark-mode .nav-menu {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+body.dark-mode .nav-logo h3 {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .nav-link {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .nav-link:hover,
+body.dark-mode .nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .hamburger .bar {
+    background-color: var(--text-color) !important;
+}
+
+/* Dark mode mobile menu - only apply background to mobile slide-out */
+@media (max-width: 768px) {
+    body.dark-mode .nav-menu {
+        background-color: rgba(26, 26, 26, 0.95) !important;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(20px);
+    }
+
+    body.dark-mode .nav-menu.active {
+        background-color: var(--bg-color) !important;
+        box-shadow: var(--shadow);
+    }
+}
+
+body.dark-mode .nav-item {
+    background: transparent !important;
+}
+
+body.dark-mode .nav-item .nav-link {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .nav-item .nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Dark mode card headers */
+body.dark-mode .card-header {
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color)) !important;
+    color: white !important;
+}
+
+body.dark-mode .card-header h3 {
+    color: white !important;
+}
+
+body.dark-mode .card-header i {
+    color: white !important;
+}
+
+/* Dark mode footer */
+body.dark-mode .footer {
+    background: var(--bg-color) !important;
+    color: var(--text-color) !important;
+    border-top: 1px solid var(--border-color);
+}
+
+body.dark-mode .footer-content {
+    background: transparent !important;
+}
+
+body.dark-mode .footer-content p {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .footer .social-link {
+    background: var(--section-bg) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--border-color);
+}
+
+body.dark-mode .footer .social-link:hover {
+    background: var(--primary-color) !important;
+    color: white !important;
+    border-color: var(--primary-color);
+}
+
+/* Additional footer dark mode overrides */
+body.dark-mode footer {
+    background: var(--bg-color) !important;
+}
+
+body.dark-mode footer * {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode footer .social-link {
+    background: var(--section-bg) !important;
+    color: var(--text-color) !important;
+}
+
+body.dark-mode footer .social-link:hover {
+    background: var(--primary-color) !important;
+    color: white !important;
+}
+
+/* Dark mode contact section */
+body.dark-mode .contact {
+    background: var(--section-bg) !important;
+}
+
+body.dark-mode .contact-info h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .contact-info p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .contact-item {
+    background: var(--bg-color) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+body.dark-mode .contact-item:hover {
+    background: var(--section-bg) !important;
+    border-color: var(--primary-color) !important;
+}
+
+body.dark-mode .contact-item i {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .contact-item h4 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .contact-item p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .contact-form {
+    background: var(--bg-color) !important;
+    padding: 2rem !important;
+    border-radius: 15px !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+    background: var(--section-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .form-group input:focus,
+body.dark-mode .form-group textarea:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2) !important;
+}
+
+body.dark-mode .form-group input::placeholder,
+body.dark-mode .form-group textarea::placeholder {
+    color: var(--text-light) !important;
+}
+
+/* Dark mode about section cards */
+body.dark-mode .about-intro-card {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+body.dark-mode .about-section {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+}
+
+body.dark-mode .about-section:hover {
+    border-color: var(--primary-color) !important;
+}
+
+/* Timeline styles for dark mode */
+body.dark-mode .edu-content-wrapper,
+body.dark-mode .exp-content-wrapper {
+    background: var(--bg-color) !important;
+    border-left-color: var(--primary-color) !important;
+}
+
+body.dark-mode .edu-content-wrapper:hover,
+body.dark-mode .exp-content-wrapper:hover {
+    background: var(--section-bg) !important;
+    border-left-color: var(--accent-color) !important;
+}
+
+body.dark-mode .timeline-marker {
+    background: var(--primary-color) !important;
+    border-color: var(--bg-color) !important;
+    box-shadow: 0 0 0 3px var(--primary-color) !important;
+}
+
+body.dark-mode .timeline-marker.current {
+    background: var(--accent-color) !important;
+    box-shadow: 0 0 0 3px var(--accent-color), 0 0 20px rgba(231, 76, 60, 0.3) !important;
+}
+
+body.dark-mode .section-header {
+    border-bottom-color: var(--border-color) !important;
+}
+
+body.dark-mode .section-header h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .edu-main-info h4,
+body.dark-mode .exp-main-info h4 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .edu-institution,
+body.dark-mode .exp-company {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .grade-value,
+body.dark-mode .exp-date span {
+    color: var(--accent-color) !important;
+}
+
+body.dark-mode .grade-label,
+body.dark-mode .exp-date i {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .edu-description p,
+body.dark-mode .exp-description p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .highlight-chip,
+body.dark-mode .skill-chip {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color)) !important;
+    color: white !important;
+}
+
+/* Fix white background elements with proper text contrast */
+body.dark-mode .stat-item {
+    color: white !important;
+}
+
+body.dark-mode .exp-date {
+    background: var(--primary-color);
+    color: white !important;
+}
+
+body.dark-mode .experience-item:hover .exp-date {
+    background: white;
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .edu-year {
+    background: var(--primary-color);
+    color: white !important;
+}
+
+body.dark-mode .skill-chip {
+    background: var(--section-bg);
+    color: var(--text-color) !important;
+    border-color: var(--border-color);
+}
+
+body.dark-mode .experience-item:hover .skill-chip {
+    background: rgba(255, 255, 255, 0.2);
+    color: white !important;
+    border-color: white;
+}
+
+/* Fix buttons and links in dark mode */
+body.dark-mode .btn-primary {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+    color: white !important;
+}
+
+body.dark-mode .btn-secondary {
+    background: transparent;
+    color: var(--primary-color) !important;
+    border: 2px solid var(--primary-color);
+}
+
+body.dark-mode .btn-secondary:hover {
+    background: var(--primary-color);
+    color: white !important;
+}
+
+/* Fix social links */
+body.dark-mode .social-link {
+    background: var(--section-bg);
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .social-link:hover {
+    background: var(--primary-color);
+    color: white !important;
+}
+
+body.dark-mode .footer .social-link {
+    background: var(--bg-color) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--border-color);
+}
+
+body.dark-mode .footer .social-link:hover {
+    background: var(--primary-color) !important;
+    color: white !important;
+    border-color: var(--primary-color);
+}
+
+/* Fix project links */
+body.dark-mode .project-link {
+    background: white;
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .project-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Fix tech tags */
+body.dark-mode .tech-tag {
+    background: var(--primary-color);
+    color: white !important;
+}
+
+/* Fix navigation */
+body.dark-mode .nav-link {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .nav-link:hover,
+body.dark-mode .nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+/* Dark mode scrollbar */
+body.dark-mode::-webkit-scrollbar {
+    width: 12px;
+}
+
+body.dark-mode::-webkit-scrollbar-track {
+    background: var(--section-bg);
+}
+
+body.dark-mode::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 6px;
+}
+
+body.dark-mode::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-color);
+}
+
+/* Dark mode skills section */
+body.dark-mode .skills {
+    background: var(--section-bg) !important;
+}
+
+body.dark-mode .skills-intro p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .category-icon {
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color)) !important;
+    color: white !important;
+}
+
+body.dark-mode .category-title h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .category-title p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .skill-item {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+}
+
+body.dark-mode .skill-item:hover {
+    background: var(--section-bg) !important;
+    border-color: var(--primary-color) !important;
+}
+
+body.dark-mode .skill-icon {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .skill-info h4 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .skill-percentage {
+    color: var(--accent-color) !important;
+}
+
+body.dark-mode .skill-description {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .skill-bar {
+    background: var(--border-color) !important;
+}
+
+body.dark-mode .skill-progress {
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color)) !important;
+}
+
+/* Professional skills dark mode */
+body.dark-mode .prof-skill-item {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+}
+
+body.dark-mode .prof-skill-item:hover {
+    background: var(--section-bg) !important;
+    border-color: var(--primary-color) !important;
+}
+
+body.dark-mode .prof-skill-icon {
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color)) !important;
+    color: white !important;
+}
+
+body.dark-mode .prof-skill-content h4 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .prof-skill-content p {
+    color: var(--text-light) !important;
+}
+
+/* Dark mode home section background */
+body.dark-mode .home {
+    background: linear-gradient(135deg, var(--bg-color) 0%, var(--section-bg) 100%);
+}
+
+/* Ensure header name is highly visible in dark mode */
+body.dark-mode .text-content h1,
+body.dark-mode .home h1 {
+    color: var(--text-color) !important;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Enhanced highlight for name in dark mode */
+body.dark-mode .text-content h1 .highlight,
+body.dark-mode .home h1 .highlight {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color)) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    font-weight: 800 !important;
+    text-shadow: none !important;
+    filter: brightness(1.2) !important;
+}
+
+/* Fallback for browsers that don't support gradient text */
+@supports not (-webkit-background-clip: text) {
+    body.dark-mode .text-content h1 .highlight,
+    body.dark-mode .home h1 .highlight {
+        color: var(--primary-color) !important;
+        background: none !important;
+    }
+}
+
+/* Additional visibility enhancement for entire name */
+body.dark-mode .home-content .text-content h1 {
+    color: var(--text-color) !important;
+    font-weight: 700 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Dark mode projects section */
+body.dark-mode .projects {
+    background: var(--bg-color) !important;
+}
+
+body.dark-mode .project-card {
+    background: var(--section-bg) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+body.dark-mode .project-card:hover {
+    background: var(--bg-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+body.dark-mode .project-content {
+    background: transparent !important;
+}
+
+body.dark-mode .project-content h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .project-content p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .tech-tag {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color)) !important;
+    color: white !important;
+}
+
+body.dark-mode .project-overlay {
+    background: rgba(52, 152, 219, 0.9) !important;
+}
+
+body.dark-mode .project-link {
+    background: var(--bg-color) !important;
+    color: var(--primary-color) !important;
+    border: 1px solid var(--primary-color) !important;
+}
+
+body.dark-mode .project-link:hover {
+    background: var(--primary-color) !important;
+    color: white !important;
+}
+
+/* Dark mode section titles and general text */
+body.dark-mode .section-title {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .section-title::after {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color)) !important;
+}
+
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4, 
+body.dark-mode h5, 
+body.dark-mode h6 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .description {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .typing-text {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .typing-animation {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .cursor {
+    color: var(--primary-color) !important;
+}
+
+/* Dark mode profile picture and hero section */
+body.dark-mode .profile-pic {
+    border-color: var(--primary-color) !important;
+}
+
+body.dark-mode .profile-pic::before {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color)) !important;
+}
+
+/* Dark mode view all projects button */
+body.dark-mode .view-all-projects .btn {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color)) !important;
+    color: white !important;
+    border: none !important;
+}
+
+body.dark-mode .view-all-projects .btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: var(--shadow-hover) !important;
+}
+
+/* Dark mode smooth transitions */
+body.dark-mode * {
+    transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Dark mode selection */
+body.dark-mode ::selection {
+    background: var(--primary-color);
+    color: white;
+}
+
+body.dark-mode ::-moz-selection {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* Final dark mode overrides for any missed elements */
+body.dark-mode .intro-text h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .intro-text p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .stat-number {
+    color: white !important;
+}
+
+body.dark-mode .stat-label {
+    color: white !important;
+}
+
+body.dark-mode .card-content {
+    background: transparent !important;
+}
+
+body.dark-mode .education-list,
+body.dark-mode .experience-timeline {
+    background: transparent !important;
+}
+
+/* Dark mode breadcrumb or navigation trail */
+body.dark-mode .breadcrumb {
+    background: var(--section-bg) !important;
+    color: var(--text-light) !important;
+}
+
+/* Ensure all containers have proper dark backgrounds */
+body.dark-mode .container {
+    background: transparent !important;
+}
+
+/* Dark mode services section */
+body.dark-mode .services {
+    background: var(--section-bg) !important;
+}
+
+body.dark-mode .services-intro p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .service-card {
+    background: var(--bg-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+body.dark-mode .service-card:hover {
+    background: var(--section-bg) !important;
+    border-color: var(--primary-color) !important;
+}
+
+body.dark-mode .service-icon {
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color)) !important;
+    color: white !important;
+}
+
+body.dark-mode .service-content h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .service-content p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .service-features li {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .service-features li::before {
+    color: var(--primary-color) !important;
+}
+
+/* Dark mode certifications section */
+body.dark-mode .certifications {
+    background: var(--section-bg) !important;
+}
+
+body.dark-mode .certifications-intro p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .certification-card {
+    background: var(--bg-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+body.dark-mode .certification-card:hover {
+    background: var(--section-bg) !important;
+    border-color: var(--primary-color) !important;
+}
+
+body.dark-mode .cert-header {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+}
+
+body.dark-mode .cert-content h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .cert-provider {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .cert-date {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .cert-content p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .cert-skills .skill-tag {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color)) !important;
+    color: white !important;
+}
+
+/* Dark mode animated elements */
+body.dark-mode .shape {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color)) !important;
+}
+
+body.dark-mode .loader-wrapper {
+    background: linear-gradient(135deg, var(--bg-color), var(--section-bg)) !important;
+}
+
+/* Dark mode loading or placeholder states */
+body.dark-mode .placeholder {
+    background: var(--border-color) !important;
+}
+
+body.dark-mode .loading {
+    background: var(--section-bg) !important;
+}
+
+/* Custom Cursor Dark Mode */
+body.dark-mode .cursor-dot {
+    background: var(--secondary-color) !important;
+}
+
+body.dark-mode .custom-cursor.hover .cursor-dot {
+    background: var(--primary-color) !important;
+}
+
+/* Notification Dark Mode */
+body.dark-mode .notification {
+    background: var(--section-bg) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+body.dark-mode .notification-success {
+    background: #27ae60 !important;
+}
+
+body.dark-mode .notification-error {
+    background: #e74c3c !important;
+}
+
+/* Project Modal Dark Mode */
+body.dark-mode .modal-content {
+    background: var(--bg-color) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+body.dark-mode .modal-header {
+    border-bottom-color: var(--border-color) !important;
+}
+
+body.dark-mode .modal-close {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .modal-close:hover {
+    background: var(--section-bg) !important;
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .tech-tag {
+    background: var(--primary-color) !important;
+    color: white !important;
+}
+
+/* Enhanced Navbar Dark Mode - Keep matching background */
+body.dark-mode .navbar.scrolled,
+body.dark-mode nav.navbar.scrolled,
+html body.dark-mode .navbar.scrolled {
+    background: linear-gradient(135deg, var(--bg-color) 0%, var(--section-bg) 100%) !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-bottom: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+/* Loading Screen Dark Mode */
+body.dark-mode .loader-wrapper,
+[data-theme="dark"] .loader-wrapper {
+    background: linear-gradient(135deg, #1e1e2f 0%, #343a52 100%) !important;
+}
+
+body.dark-mode .loader-text,
+[data-theme="dark"] .loader-text {
+    color: var(--primary-color) !important;
+}
+
+body.dark-mode .loader-subtitle,
+[data-theme="dark"] .loader-subtitle {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .loader-progress .progress-bar,
+[data-theme="dark"] .loader-progress .progress-bar {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color)) !important;
+}
+
+/* Floating Elements Dark Mode */
+body.dark-mode .float-element {
+    background: rgba(114, 162, 255, 0.1) !important;
+    border-color: rgba(114, 162, 255, 0.2) !important;
+}
+
+/* Scroll Progress Dark Mode */
+body.dark-mode .scroll-progress .progress-bar {
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color)) !important;
+}
+
+/* Hero Background Dark Mode */
+body.dark-mode .hero-background {
+    background: linear-gradient(135deg, 
+        rgba(30, 30, 47, 0.8) 0%, 
+        rgba(52, 58, 77, 0.9) 50%, 
+        rgba(30, 30, 47, 0.8) 100%) !important;
+}
+
+/* Resume Section Dark Mode */
+body.dark-mode .resume,
+[data-theme="dark"] .resume {
+    background: var(--section-bg) !important;
+}
+
+body.dark-mode .resume-intro h3,
+[data-theme="dark"] .resume-intro h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .resume-intro p,
+[data-theme="dark"] .resume-intro p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .highlight-item,
+[data-theme="dark"] .highlight-item {
+    background: var(--bg-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+body.dark-mode .highlight-item:hover,
+[data-theme="dark"] .highlight-item:hover {
+    background: var(--section-bg) !important;
+    border-color: var(--primary-color) !important;
+}
+
+body.dark-mode .highlight-content h4,
+[data-theme="dark"] .highlight-content h4 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .highlight-content p,
+[data-theme="dark"] .highlight-content p {
+    color: var(--text-light) !important;
+}
+
+/* Resume Modal Dark Mode */
+body.dark-mode .resume-modal .modal-content,
+[data-theme="dark"] .resume-modal .modal-content {
+    background: var(--bg-color) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+body.dark-mode .resume-modal .modal-header,
+[data-theme="dark"] .resume-modal .modal-header {
+    background: var(--section-bg) !important;
+    border-bottom-color: var(--border-color) !important;
+}
+
+body.dark-mode .resume-modal .modal-header h3,
+[data-theme="dark"] .resume-modal .modal-header h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .resume-modal .modal-close,
+[data-theme="dark"] .resume-modal .modal-close {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .resume-modal .modal-close:hover,
+[data-theme="dark"] .resume-modal .modal-close:hover {
+    background: var(--border-color) !important;
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .resume-modal .modal-actions,
+[data-theme="dark"] .resume-modal .modal-actions {
+    background: var(--section-bg) !important;
+    border-top-color: var(--border-color) !important;
+}
+
+body.dark-mode .pdf-container,
+[data-theme="dark"] .pdf-container {
+    background: var(--section-bg) !important;
+}
+
+/* Certifications Section Dark Mode */
+body.dark-mode .certifications,
+[data-theme="dark"] .certifications {
+    background: var(--section-bg) !important;
+}
+
+body.dark-mode .certifications-intro p,
+[data-theme="dark"] .certifications-intro p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .certificate-card,
+[data-theme="dark"] .certificate-card {
+    background: var(--bg-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+body.dark-mode .certificate-card:hover,
+[data-theme="dark"] .certificate-card:hover {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3) !important;
+}
+
+body.dark-mode .certificate-details h4,
+[data-theme="dark"] .certificate-details h4 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .certificate-details p,
+[data-theme="dark"] .certificate-details p {
+    color: var(--text-light) !important;
+}
+
+/* Certificate Modal Dark Mode */
+body.dark-mode .certificate-modal .modal-content,
+[data-theme="dark"] .certificate-modal .modal-content {
+    background: var(--bg-color) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+body.dark-mode .certificate-modal .modal-header,
+[data-theme="dark"] .certificate-modal .modal-header {
+    border-bottom-color: var(--border-color) !important;
+}
+
+body.dark-mode .certificate-modal .modal-header h3,
+[data-theme="dark"] .certificate-modal .modal-header h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .certificate-modal .modal-close,
+[data-theme="dark"] .certificate-modal .modal-close {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .certificate-modal .modal-close:hover,
+[data-theme="dark"] .certificate-modal .modal-close:hover {
+    color: var(--text-color) !important;
+}
+body.dark-mode .certifications,
+[data-theme="dark"] .certifications {
+    background: var(--section-bg) !important;
+}
+
+body.dark-mode .certifications-intro p,
+[data-theme="dark"] .certifications-intro p {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .certification-card,
+[data-theme="dark"] .certification-card {
+    background: var(--bg-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+body.dark-mode .certification-card:hover,
+[data-theme="dark"] .certification-card:hover {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 10px 30px rgba(114, 162, 255, 0.1) !important;
+}
+
+body.dark-mode .cert-content h3,
+[data-theme="dark"] .cert-content h3 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .cert-content p,
+[data-theme="dark"] .cert-content p {
+    color: var(--text-light) !important;
+}
+
+/* Dashboard Modal Dark Mode */
+body.dark-mode .dashboard-modal .modal-content,
+[data-theme="dark"] .dashboard-modal .modal-content {
+    background: var(--bg-color) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+body.dark-mode .dashboard-overview h4,
+body.dark-mode .dashboard-features h4,
+body.dark-mode .dashboard-tech h4,
+[data-theme="dark"] .dashboard-overview h4,
+[data-theme="dark"] .dashboard-features h4,
+[data-theme="dark"] .dashboard-tech h4 {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .dashboard-overview p,
+body.dark-mode .dashboard-features li,
+[data-theme="dark"] .dashboard-overview p,
+[data-theme="dark"] .dashboard-features li {
+    color: var(--text-light) !important;
+}
+
+body.dark-mode .tech-item,
+[data-theme="dark"] .tech-item {
+    background: var(--section-bg) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .tech-item:hover,
+[data-theme="dark"] .tech-item:hover {
+    border-color: var(--primary-color) !important;
+    background: rgba(114, 162, 255, 0.1) !important;
+}
+
+body.dark-mode .dashboard-actions,
+[data-theme="dark"] .dashboard-actions {
+    border-top-color: var(--border-color) !important;
+}
